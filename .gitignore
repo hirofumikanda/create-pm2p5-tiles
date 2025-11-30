@@ -1,0 +1,6 @@
+.venv
+tif/
+tif_3857/
+tif_3857_terrainrgb/
+terrainrgb/
+*.nc
